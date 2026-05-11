@@ -2,7 +2,7 @@ User-agent: *
 Allow: /
 
 # Sitemap Location
-Sitemap: https://yourwebsite.com/sitemap.xml
+Sitemap: https://fitness-and-training-for-treks.netlify.app/sitemap.xml
 
 # Google Bot
 User-agent: Googlebot
